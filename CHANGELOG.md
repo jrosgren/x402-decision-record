@@ -13,7 +13,7 @@ Additive only (SPEC §12.0): the record format, schemas, verifiers and all 75 v1
 
 ## v1.0.1 (20.11.2026)
 
-Thanks to **Abdellah (holistis, agent-receipt-verify)**, who built an independent verifier from the v1.0 spec, passed all 70 cases, and reported the items below in the x402 Slack thread on 19.11.
+Thanks to **Abdellah (holistis, [agent-receipt-verify](https://github.com/holistis/agent-receipt-verify))**, who built an independent verifier from the v1.0 spec, passed all 70 cases, and reported the items below in the x402 Slack thread on 19.11.
 
 - **Fixed:** with git `core.autocrlf=true` the keyset JSON was checked out with CRLF line endings, so its SHA-256 (`ffe2d99a…`) no longer matched the anchor `958754dbd30cea1c7fa2937b674242d75a5297f5edcb3a5a3d48d0878223f745` and one vector failed. New `.gitattributes` turns off line-ending conversion for `*.json`, `*.pem` and `verifier/verify.html`. The committed bytes are LF, unchanged, and the anchor is unchanged. SPEC §9.1 now says the anchor is over the exact published bytes, and how to fetch them.
 - **Clarified (SPEC §8):** a field not listed in `field_evidence_ceilings` is treated as `issuer_assertion`; an empty map is valid.
