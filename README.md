@@ -1,6 +1,6 @@
 # x402 decision record (example)
 
-One production record has been issued (1 December 2026, key payvetted-prod-2026-12, before a real x402 USDC payment on Base) in a one-off run. A public production signing endpoint is not live yet." Lägg sedan till en ny rubrik
+One production record has been issued (1 December 2026, key payvetted-prod-2026-12, before a real x402 USDC payment on Base) in a one-off run. A public production signing endpoint is not live yet." 
 
 ## The idea
 
