@@ -3,6 +3,7 @@
 All releases of x402-decision-record. The record format is `schema_version: "1.0"` in every 1.0.x release. Patch releases are additive only (SPEC §12.0): a record that is VALID under v1.0.0 stays VALID.
 
 ## 2026-12-09
+- README now reflects the one production record issued on 1 December 2026
 
 ## v1.0.2 (24.11.2026)
 
