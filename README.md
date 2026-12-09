@@ -1,6 +1,6 @@
 # x402 decision record (example)
 
-**EXAMPLE DATA ONLY, with one exception.** This repository is an illustrative example of a signed pre-payment decision record for agent payments on [x402](https://www.x402.org/). The sample records and test vectors are made-up illustrations, signed only with the demo key. The published keyset also lists the Payvetted production public key `payvetted-prod-2026-12`. A production signing endpoint is not live, and Payvetted issues no production records yet.
+One production record has been issued (1 December 2026, key payvetted-prod-2026-12, before a real x402 USDC payment on Base) in a one-off run. A public production signing endpoint is not live yet." Lägg sedan till en ny rubrik
 
 ## The idea
 
